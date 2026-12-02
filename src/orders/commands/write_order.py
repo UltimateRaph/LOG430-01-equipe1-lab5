@@ -127,7 +127,7 @@ def delete_order(order_id: int):
 
             # Redis
             #update_stock_redis(order_items, '+')
-            #delete_order_from_redis(order_id)
+            delete_order_from_redis(order_id)
             return 1  
         else:
             return 0  
